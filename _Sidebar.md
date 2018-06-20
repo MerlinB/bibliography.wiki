@@ -1,2 +1,2 @@
 # Sidebar
-- [test](Die test Seite)
+OOOkay, no links.
